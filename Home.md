@@ -2,12 +2,11 @@
 
 Bem-vindo à Wiki completa do repositório **Aprenda Programação Python**.
 
-Este repositório e esta documentação englobam desde os fundamentos absolutos até os conceitos avançados de Inteligência Artificial para programadores.
 
 > [!NOTE]
-> Você pode navegar pelos **21 módulos** do curso completo utilizando o menu lateral (Sidebar) desta Wiki.
+> Você pode navegar pelos **21 módulos**  utilizando o menu lateral (Sidebar) desta Wiki.
 
-## Estrutura do Curso
+## Estrutura
 
 A jornada de aprendizado está dividida em 21 grandes módulos:
 
